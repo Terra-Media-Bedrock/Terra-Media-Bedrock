@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terra-Média Bedrock (TMB)</title>
+  <meta name="theme-color" content="#0b0f0d">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=MedievalSharp&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+  <header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Ir para a página inicial">
+      <img class="brand-logo" src="images/logo.png" alt="Logo da Terra-Média Bedrock">
+      <span class="brand-text">
+        <span class="site-title">Terra-Média Bedrock (TMB)</span>
+      </span>
+    </a>
+
+    <div class="social-links" aria-label="Redes sociais">
+      <a class="social-link discord" href="https://discord.gg/UN55AC2YFc" target="_blank" rel="noopener noreferrer" aria-label="Entrar no Discord">
+        <img src="images/discord.png" alt="">
+      </a>
+      <a class="social-link minecraft" href="downloads.html">
+        <img src="images/minecraft.png" alt="">
+      </a>
+      <a class="social-link youtube" href="https://www.youtube.com/channel/UC9uCLMsO_e6Xk1dCZX9IrGw?sub_confirmation=1" target="_blank" rel="noopener noreferrer" aria-label="Acessar o YouTube">
+        <img src="images/youtube.png" alt="">
+      </a>
+    </div>
+  </div>
+
+  <nav class="site-nav" aria-label="Navegação principal">
+    <a href="index.html">Início</a>
+    <a href="gallery.html">Galeria</a>
+    <a href="news.html">Novidades</a>
+    <a href="about.html">Sobre</a>
+    <a href="downloads.html">Downloads</a>
+  </nav>
+  
+</header>
+  <main>
+    <section class="page-hero reveal">
+      <p class="eyebrow">Sobre a comunidade</p>
+      <h1>Uma sociedade apaixonada por Tolkien e Minecraft</h1>
+        Somos uma comunidade que quer transformar Minecraft Bedrock em um espaço de aventura, convivência e construção temática, sempre com a alma da Terra-média.
+      </p>
+    </section>
+
+    <section class="content-section reveal">
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Projeto</h3>
+          <p>Desenvolvemos construções detalhadas que recriam os locais mais icônicos da Terra-média, baseado nos livros e filmes do Senhor dos Anéis.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Missão</h3>
+          <p>Oferecer uma experiência medieval imersiva para quem quer explorar a Terra-média dentro do Minecraft.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Identidade</h3>
+          <p>O projeto tem uma identidade única, o servidor é focado para pessoas que jogam o Minecraft Bedrock Edition.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="music-panel">
+      <div>
+        <p class="footer-label">Trilha sonora</p>
+        <p class="footer-note">Ajuste o volume da música ambiente</p>
+      </div>
+      <div class="music-controls">
+        <button class="music-toggle" id="musicToggle" type="button">Tocar música</button>
+        <label class="volume-control">
+          <span>Volume</span>
+          <input type="range" id="volumeControl" min="0" max="1" step="0.01" value="0.3">
+        </label>
+      </div>
+
+      <p>© 2026 Terra-Média Bedrocck</p>
+
+</footer>
+<audio id="bgMusic" loop preload="metadata">
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+<script src="script.js"></script>
+</body>
+</html>
